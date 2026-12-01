@@ -919,6 +919,7 @@ lm: { // 르메이에르
                         'b4': new naver.maps.LatLngBounds(
                             new naver.maps.LatLng(37.563737, 126.979560), // SW
                             new naver.maps.LatLng(37.565938, 126.982497)  // NE
+                            ),
                         'b3': new naver.maps.LatLngBounds(
                             new naver.maps.LatLng(37.563737, 126.979560), // SW
                             new naver.maps.LatLng(37.565938, 126.982497)  // NE
@@ -1005,6 +1006,61 @@ lm: { // 르메이에르
                         operating_hours: '오전 10:30 ~ 오후 8:00'
                     }
                 },
+                'avenuel': { // 롯데에비뉴엘
+    polygonCoords: [
+        new naver.maps.LatLng(37.564478, 126.981620),
+        new naver.maps.LatLng(37.564381, 126.981991),
+        new naver.maps.LatLng(37.563904, 126.981777),
+        new naver.maps.LatLng(37.563995, 126.981410),
+    ],
+    floors: ['b2', 'b1', '1f', '3f', '4f'],
+    images: {
+        'b2': 'https://raw.githubusercontent.com/candream99/disabledmap/main/avenuel/B_2.png',
+        'b1': 'https://raw.githubusercontent.com/candream99/disabledmap/main/avenuel/B_1.png',
+        '1f': 'https://raw.githubusercontent.com/candream99/disabledmap/main/avenuel/1_F.png',
+        '3f': 'https://raw.githubusercontent.com/candream99/disabledmap/main/avenuel/3_F.png',
+        '4f': 'https://raw.githubusercontent.com/candream99/disabledmap/main/avenuel/4_F.png',
+    },
+    // 층별 이미지 경계 정보 (모든 층 동일한 경계 사용)
+    floorBounds: {
+        'b2': new naver.maps.LatLngBounds(
+            new naver.maps.LatLng(37.563825, 126.981103), // SW
+            new naver.maps.LatLng(37.564652, 126.982294)  // NE
+        ),
+        'b1': new naver.maps.LatLngBounds(
+            new naver.maps.LatLng(37.563825, 126.981103), // SW
+            new naver.maps.LatLng(37.564652, 126.982294)  // NE
+        ),
+        '1f': new naver.maps.LatLngBounds(
+            new naver.maps.LatLng(37.563825, 126.981103), // SW
+            new naver.maps.LatLng(37.564652, 126.982294)  // NE
+        ),
+        '3f': new naver.maps.LatLngBounds(
+            new naver.maps.LatLng(37.563825, 126.981103), // SW
+            new naver.maps.LatLng(37.564652, 126.982294)  // NE
+        ),
+        '4f': new naver.maps.LatLngBounds(
+            new naver.maps.LatLng(37.563825, 126.981103), // SW
+            new naver.maps.LatLng(37.564652, 126.982294)  // NE
+        ),
+    },
+    currentFloor: '1f',
+    polygon: null,
+    accessInfo: {
+        '주출입구 경사로': false,
+        '장애인 화장실': true,
+        '장애인 주차장': true,
+        '엘리베이터': true,
+        '주출입구 단차': false
+    },
+    // 건물 상세 정보 (검색 리스트 및 팝업용)
+    buildingInfo: {
+        name: '롯데에비뉴엘',
+        image_url: 'https://raw.githubusercontent.com/candream99/disabledmap/main/avenuel/ave.jpg',
+        address: '서울특별시 중구 남대문로 73',
+        operating_hours: '10:30~20:00'
+    }
+},
                 't8': { // 건물 3: 타워8
                     polygonCoords: [
                         new naver.maps.LatLng(37.570859, 126.980318),
