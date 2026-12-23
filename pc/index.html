@@ -739,6 +739,43 @@ script.onload = function() {
                 operating_hours: '오전 10:30 ~ 오후 8:00'
             }
         },
+                westin: { // 웨스틴조선
+            polygonCoords: [
+                new naver.maps.LatLng(37.564710, 126.979743),
+                new naver.maps.LatLng(37.564950, 126.980435),
+                new naver.maps.LatLng(37.564423, 126.980717),
+                new naver.maps.LatLng(37.564138, 126.980352),
+                new naver.maps.LatLng(37.564081, 126.980165),
+                new naver.maps.LatLng(37.564231, 126.979711)
+            ],
+            floors: ['b1', '1f', '2f', '3f'],
+            images: {
+                'b1': 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/B_1.png',
+                '1f': 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/1_F.png',
+                '2f': 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/2_F.png',
+                '3f': 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/3_F.png'
+            },
+            floorBounds: {
+                'b1': new naver.maps.LatLngBounds(new naver.maps.LatLng(37.563940, 126.979432), new naver.maps.LatLng(37.565129, 126.980873)),
+                '1f': new naver.maps.LatLngBounds(new naver.maps.LatLng(37.563940, 126.979432), new naver.maps.LatLng(37.565129, 126.980873)),
+                '2f': new naver.maps.LatLngBounds(new naver.maps.LatLng(37.563940, 126.979432), new naver.maps.LatLng(37.565129, 126.980873)),
+                '3f': new naver.maps.LatLngBounds(new naver.maps.LatLng(37.563940, 126.979432), new naver.maps.LatLng(37.565129, 126.980873))
+            },
+            currentFloor: '1f',
+            accessInfo: {
+                '주출입구 경사로': false,
+                '장애인 화장실': true,
+                '장애인 주차장': true,
+                '엘리베이터': true,
+                '주출입구 단차': false
+            },
+            buildingInfo: {
+                name: '웨스틴조선',
+                image_url: 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/westin.jpg',
+                address: '서울 중구 소공로 106',
+                operating_hours: '8:00~24:00'
+            }
+        },
                 avenuel: { // 롯데에비뉴엘
             polygonCoords: [
                 new naver.maps.LatLng(37.564478, 126.981620),
