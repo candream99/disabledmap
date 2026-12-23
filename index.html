@@ -1061,6 +1061,58 @@ lm: { // 르메이에르
         operating_hours: '10:30~20:00'
     }
 },
+                'westin': { // 웨스틴조선
+    polygonCoords: [
+        new naver.maps.LatLng(37.564710, 126.979743),
+        new naver.maps.LatLng(37.564950, 126.980435),
+        new naver.maps.LatLng(37.564423, 126.980717),
+        new naver.maps.LatLng(37.564138, 126.980352),
+        new naver.maps.LatLng(37.564081, 126.980165),
+        new naver.maps.LatLng(37.564231, 126.979711),
+    ],
+    floors: ['b1', '1f', '2f', '3f'],
+    images: {
+        'b1': 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/B_1.png',
+        '1f': 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/1_F.png',
+        '2f': 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/2_F.png',
+        '3f': 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/3_F.png',
+    },
+    // 층별 이미지 경계 정보 (모든 층 동일한 경계 사용)
+    floorBounds: {
+        'b1': new naver.maps.LatLngBounds(
+            new naver.maps.LatLng(37.563940, 126.979432), // SW
+            new naver.maps.LatLng(37.565129, 126.980873)  // NE
+        ),
+        '1f': new naver.maps.LatLngBounds(
+            new naver.maps.LatLng(37.563940, 126.979432), // SW
+            new naver.maps.LatLng(37.565129, 126.980873)  // NE
+        ),
+        '2f': new naver.maps.LatLngBounds(
+            new naver.maps.LatLng(37.563940, 126.979432), // SW
+            new naver.maps.LatLng(37.565129, 126.980873)  // NE
+        ),
+        '3f': new naver.maps.LatLngBounds(
+            new naver.maps.LatLng(37.563940, 126.979432), // SW
+            new naver.maps.LatLng(37.565129, 126.980873)  // NE
+        ),
+    },
+    currentFloor: '1f',
+    polygon: null,
+    accessInfo: {
+        '주출입구 경사로': false,
+        '장애인 화장실': true,
+        '장애인 주차장': true,
+        '엘리베이터': true,
+        '주출입구 단차': false
+    },
+    // 건물 상세 정보 (검색 리스트 및 팝업용)
+    buildingInfo: {
+        name: '웨스틴조선',
+        image_url: 'https://raw.githubusercontent.com/candream99/disabledmap/main/westin/westin.jpg',
+        address: '서울 중구 소공로 106',
+        operating_hours: '8:00~24:00'
+    }
+},
                 't8': { // 건물 3: 타워8
                     polygonCoords: [
                         new naver.maps.LatLng(37.570859, 126.980318),
